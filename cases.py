@@ -121,7 +121,7 @@ cases = {
     "Recoil Case": 78,
     "Dreams & Nightmares Case": 8,
     "Kilowatt Case": 9,
-    "Revolution Case": 11,
+    "Revolution Case": 13,
     "Sealed Genesis Terminal": 4,
 }
 
