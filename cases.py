@@ -119,10 +119,11 @@ cases = {
     "Operation Phoenix Weapon Case": 16,
     "Falchion Case": 8,
     "Recoil Case": 78,
-    "Dreams & Nightmares Case": 8,
+    "Dreams & Nightmares Case": 12,
     "Kilowatt Case": 9,
     "Revolution Case": 13,
     "Sealed Genesis Terminal": 4,
+    "Sealed Dead Hand Terminal": 1
 }
 
 
